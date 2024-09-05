@@ -18,4 +18,4 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
-/storage/nsol-bpo-erp-firebase.json
+/storage/firebase.json
